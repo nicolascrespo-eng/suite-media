@@ -4,9 +4,9 @@ Assets estáticos optimizados (WebP + MP4) con fotos reales oficiales de atletas
 
 ## Estructura
 
-- `video/home-loop.mp4` — Loop nativo H.264 960×540 (*Rip the Script*: Cristiano Ronaldo, Erling Haaland, Vini Jr.).
+- `video/home-loop.mp4` — Loop nativo H.264 960×540 sin Mbappé (`2.53 s`, *Rip the Script*: Cristiano Ronaldo, Erling Haaland, Vini Jr.).
 - `lopecito/home-poster.webp` e `iris/home-poster.webp` — Frame inicial de Cristiano Ronaldo (*Rip the Script*, 960×540 WebP).
-- `lopecito/*.webp` — Banners dark-studio por sección (960×440 WebP) con atletas reales Nike: Kylian Mbappé (`alocado`), Cristiano Ronaldo (`booking`), Vinícius Jr. (`cancelacion`), LeBron James (`aging`), Ronaldo Nazário (`transferencias`), Ronaldinho (`cierre`), Virgil van Dijk (`historial`), Leandro Paredes (`novedades`), Carlos Alcaraz (`competencia`), Kobe Bryant (`config`), Serena Williams (`fotos`).
+- `lopecito/*.webp` — Banners dark-studio por sección (960×440 WebP) con atletas reales Nike: Rafael Nadal (`alocado`), Cristiano Ronaldo (`booking`), Vinícius Jr. (`cancelacion`), LeBron James (`aging`), Ronaldo Nazário (`transferencias`), Ronaldinho (`cierre`), Virgil van Dijk (`historial`), Leandro Paredes (`novedades`), Carlos Alcaraz (`competencia`), Kobe Bryant (`config`), Sabrina Ionescu (`fotos`).
 - `lopecito/tiles/*.webp` — Miniaturas para la grilla de Home (420×260 WebP).
 - `transferencias/hero.webp` — Banner editorial con LeBron James (`760×280` WebP) para Transferencias Internas.
 - `iris/*.webp` — Banners compactos por módulo (960×360 WebP): Giannis Antetokounmpo (`pricing`), Victor Wembanyama (`assortment`), Sha'Carri Richardson (`content`), Eliud Kipchoge (`alertas`), A'ja Wilson (`promos`).
