@@ -11,4 +11,5 @@ Assets estáticos optimizados (WebP + MP4) con fotos reales oficiales de atletas
 - `transferencias/hero.webp` — Banner editorial con LeBron James (`760×280` WebP) para Transferencias Internas.
 - `iris/*.webp` — Banners compactos por módulo (960×360 WebP): Giannis Antetokounmpo (`pricing`), Victor Wembanyama (`assortment`), Sha'Carri Richardson (`content`), Eliud Kipchoge (`alertas`), A'ja Wilson (`promos`).
 - `hub/crosskick.webp` — Pablo Matera (Los Pumas Nike Rugby, `960×440` WebP) para la card de Crosskick en el Centro de Plataformas.
+- `hub/zeppelin.webp` — Siya Kolisi (Springboks Nike Rugby, `960×440` WebP) para la card de Zeppelin en el Centro de Plataformas.
 - `favicons/zeppelin.png` — Ícono/favicon `128×128` PNG del logo de viento de Zeppelin.
